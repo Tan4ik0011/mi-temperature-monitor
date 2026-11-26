@@ -1,0 +1,11 @@
+pushgateway_url: "http://localhost:9091"
+interval_seconds: 10
+
+sensors:
+  - mac: "AA:BB:CC:DD:EE:01"
+    instance: "input"
+    job: "xiaomi_sensors"
+
+  - mac: "AA:BB:CC:DD:EE:02"
+    instance: "output"
+    job: "xiaomi_sensors"
